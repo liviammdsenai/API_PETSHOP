@@ -1,0 +1,36 @@
+### Criar um animal
+POST http://localhost:3000/animais
+Content-Type: application/json
+
+{
+  "nome_pet": "Flocky",
+  "tipo_pet": "Gato",
+  "nome_dono": "Livia",
+  "tel_contato": "32998591202"
+}
+
+###
+
+### Listar todos os animais 
+GET http://localhost:3000/animais
+Accept: application/json
+
+###
+
+
+### Atualizar livro
+PUT http://localhost:3000/animais/1
+Content-Type: application/json
+
+{
+  "id_pet": "11",
+  "nome_pet": "Flocky",
+  "tipo_pet": "Gato",
+  "nome_dono": "Livia",
+  "tel_contato": "32998679400"
+}
+
+###
+
+### Deletar aluno
+DELETE http://localhost:3000/animais/11
